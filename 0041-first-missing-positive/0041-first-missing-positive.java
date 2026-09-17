@@ -8,7 +8,7 @@ class Solution {
         int i=0, n=arr.length;
 
         while(i<n){
-            if(arr[i]<=0 || arr[i]>n|| arr[i]==arr[arr[i]-1]) i++;
+            if(arr[i]<=0 || arr[i]>n||arr[i]==i+1|| arr[i]==arr[arr[i]-1]) i++;
             else swap(arr, i, arr[i]-1);
         }
         for(i=0; i<n; i++){
