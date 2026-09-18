@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0086-partition-list](https://github.com/b9n45/LeetCode/tree/master/0086-partition-list) |
 | [0148-sort-list](https://github.com/b9n45/LeetCode/tree/master/0148-sort-list) |
 | [0287-find-the-duplicate-number](https://github.com/b9n45/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/b9n45/LeetCode/tree/master/0021-merge-two-sorted-lists) |
+| [0086-partition-list](https://github.com/b9n45/LeetCode/tree/master/0086-partition-list) |
 | [0148-sort-list](https://github.com/b9n45/LeetCode/tree/master/0148-sort-list) |
 ## Recursion
 |  |
