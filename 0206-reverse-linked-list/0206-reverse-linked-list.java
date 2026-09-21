@@ -9,7 +9,7 @@
  * }
  */
 class Solution {
-    public ListNode reverseList(ListNode head) {
+  //  public ListNode reverseList(ListNode head) {
         //    if (head == null || head.next == null) {
         //     return head;
         // }
@@ -27,19 +27,30 @@ class Solution {
         // a.get(0).next=null;
 
         // return a.get(n-1);
+    //}
+    //  public ListNode reverseList(ListNode head) {
 
+    //     ListNode prev=null;
+    //     ListNode forv=prev;
+    //     ListNode curr=head;
 
-        ListNode prev=null;
-        ListNode forv=prev;
-        ListNode curr=head;
+    //     while(curr!=null){
+    //         forv=curr.next;
+    //         curr.next=prev;
+    //         prev=curr;
+    //         curr=forv;
 
-        while(curr!=null){
-            forv=curr.next;
-            curr.next=prev;
-            prev=curr;
-            curr=forv;
+    //     }
+    //     return prev;
+    // }
+     public ListNode reverseList(ListNode head) {
+      
+      if(head==null||head.next==null) return head; 
+       ListNode a=head.next;
+       head.next=null;
+       ListNode b=reverseList(a);
+       a.next=head;
+       return b;
 
-        }
-        return prev;
-    }
+     }
 }
