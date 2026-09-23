@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/b9n45/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/b9n45/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0086-partition-list](https://github.com/b9n45/LeetCode/tree/master/0086-partition-list) |
+| [0092-reverse-linked-list-ii](https://github.com/b9n45/LeetCode/tree/master/0092-reverse-linked-list-ii) |
 | [0148-sort-list](https://github.com/b9n45/LeetCode/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/b9n45/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/b9n45/LeetCode/tree/master/0234-palindrome-linked-list) |
