@@ -8,27 +8,71 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-class Solution {
-    public ListNode reverseBetween(ListNode head, int left, int right) {
+class Solution {public ListNode reverseBetween(ListNode head, int left, int right) {
+
+        ListNode d=new ListNode(-1);
+        d.next=head;
+
+        ListNode temp=d;
         
-        ArrayList <ListNode> arr=new ArrayList<>();
-        ListNode temp=head;
-        while(temp!=null){
-            arr.add(temp);
+        for(int i=1;i<left; i++){
+            temp=temp.next;
+           
+        }
+        ListNode tail1=temp;
+        ListNode head2=temp.next;
+        
+        for(int i=1; i<=right-left+1;i++){
             temp=temp.next;
         }
-        int i=left-1,j=right-1;
-        while(i<j){
-            ListNode t1=arr.get(i);
-            ListNode t2=arr.get(j);
-            arr.set(i,t2);
-            arr.set(j,t1);
-            i++;
-            j--;
+        ListNode tail2=temp;
+        ListNode head3=temp.next;
+
+        tail1.next=null;
+        tail2.next=null;
+        re(head2);
+        
+        tail1.next=tail2;
+        head2.next=head3;
+        return d.next;
+
+
+}
+public void re(ListNode head){
+
+      ListNode prev=null;
+        ListNode forv=prev;
+        ListNode curr=head;
+
+        while(curr!=null){
+            forv=curr.next;
+            curr.next=prev;
+            prev=curr;
+            curr=forv;
+
         }
-        for(i=0; i<arr.size(); i++){
-            arr.get(i).next=(i==arr.size()-1)?null: arr.get(i+1);
-        }
-        return arr.get(0);
-    }
+  }
+
+    // public ListNode reverseBetween(ListNode head, int left, int right) {
+        
+    //     ArrayList <ListNode> arr=new ArrayList<>();
+    //     ListNode temp=head;
+    //     while(temp!=null){
+    //         arr.add(temp);
+    //         temp=temp.next;
+    //     }
+    //     int i=left-1,j=right-1;
+    //     while(i<j){
+    //         ListNode t1=arr.get(i);
+    //         ListNode t2=arr.get(j);
+    //         arr.set(i,t2);
+    //         arr.set(j,t1);
+    //         i++;
+    //         j--;
+    //     }
+    //     for(i=0; i<arr.size(); i++){
+    //         arr.get(i).next=(i==arr.size()-1)?null: arr.get(i+1);
+    //     }
+    //     return arr.get(0);
+    // }
 }
