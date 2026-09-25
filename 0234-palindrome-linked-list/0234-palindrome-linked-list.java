@@ -10,6 +10,7 @@
  */
 class Solution {
     public boolean isPalindrome(ListNode head) {
+        // we find the midel of LinkedlList
         ListNode s=head;
         ListNode f=head;
         while(f.next!=null && f.next.next!=null){
@@ -18,11 +19,11 @@ class Solution {
 
         }
         
-        
+        // reverse second hlaf of LinkedList
         ListNode b= reverseList(s.next);
         s=null;
         ListNode a=head;
-
+       // compare both hlaf ,   becuse of this condition odd case also run '''a!=null && b!=null'''
         while(a!=null && b!=null){
             if(a.val!=b.val) return false;
             a=a.next;
