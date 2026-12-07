@@ -13,15 +13,24 @@ class Solution {
         
      Stack<ListNode> st= new Stack<ListNode>();
      ListNode temp=head;
+    //  while(temp!=null){
+    //     if(st.empty()|| st.peek().val>=temp.val){
+    //         st.push(temp);
+    //         temp=temp.next;
+    //     }else if(temp.val>st.peek().val){
+    //         st.pop();
+    //     }
+    //  }
      while(temp!=null){
-        if(st.empty()|| st.peek().val>=temp.val){
-            st.push(temp);
-            temp=temp.next;
-        }else if(temp.val>st.peek().val){
-            st.pop();
-        }
+       while(st.size()>0 && st.peek().val<temp.val){
+        st.pop();
+       }
+       st.push(temp);
+       temp=temp.next;
+
      }
-    
+
+
      while(st.size()>0){
         ListNode top=st.pop();
         top.next=temp;
