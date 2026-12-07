@@ -13,14 +13,26 @@ class Solution {
         
      Stack<ListNode> st= new Stack<ListNode>();
      ListNode temp=head;
-    //  while(temp!=null){
-    //     if(st.empty()|| st.peek().val>=temp.val){
-    //         st.push(temp);
-    //         temp=temp.next;
-    //     }else if(temp.val>st.peek().val){
-    //         st.pop();
-    //     }
-    //  }
+
+     // Time: O(n). Space: O(n)
+     while(temp!=null){
+        if(st.empty()|| st.peek().val>=temp.val){
+            st.push(temp);
+            temp=temp.next;
+        }else if(temp.val>st.peek().val){
+            st.pop();
+        }
+     }
+
+//     86
+// ms
+// Beats
+// 5.45%
+// Memory
+// 143.92
+// MB
+// Beats
+// 15.47%
      while(temp!=null){
        while(st.size()>0 && st.peek().val<temp.val){
         st.pop();
