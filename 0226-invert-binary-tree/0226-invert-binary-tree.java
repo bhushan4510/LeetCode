@@ -19,15 +19,27 @@ class Solution {
    return root;
    
     }
-    public void help(TreeNode root){// preorder
+    
+    public void help(TreeNode root){// inorder
    if(root==null) return;
-     help(root.right);
+  
      
       TreeNode temp=root.right;
               root.right=root.left;
               root.left=temp;
-     help(root.right);
+       help(root.right);
+        help(root.left);
     }
+      
+//     public void help(TreeNode root){// inorder
+//    if(root==null) return;
+//      help(root.right);
+     
+//       TreeNode temp=root.right;
+//               root.right=root.left;
+//               root.left=temp;
+//      help(root.right);
+//     }
 //     public void help(TreeNode root){// preorder
 //    if(root==null) return;
 //      help(root.right);
