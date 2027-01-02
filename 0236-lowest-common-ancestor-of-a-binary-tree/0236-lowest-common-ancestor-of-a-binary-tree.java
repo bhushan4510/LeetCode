@@ -11,8 +11,8 @@ class Solution {
     public TreeNode lowestCommonAncestor(TreeNode root, TreeNode p, TreeNode q) {
         if(root==null) return null;
         if(root==p || root==q) return root;
-       boolean pleft= exist(root.left,p.val);
-       boolean qleft=exist(root.left,q.val);
+       boolean pleft= exist(root.left,p);
+       boolean qleft=exist(root.left,q);
        if(pleft && qleft) return lowestCommonAncestor(root.left,p,q);
        if(!pleft && !qleft) return lowestCommonAncestor(root.right,p,q);
        else{
@@ -21,9 +21,9 @@ class Solution {
 
 
     }
-    public boolean exist(TreeNode root, int val){
+    public boolean exist(TreeNode root, TreeNode val){
         if(root==null) return false;
-        if(root.val==val) return true;
+        if(root==val) return true;
        return exist(root.left,val) || exist(root.right,val);
     }
 }
